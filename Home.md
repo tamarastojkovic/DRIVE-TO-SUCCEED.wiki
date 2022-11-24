@@ -43,7 +43,7 @@
   - ER dijagram u domenu registracije i administracije i ako je neophodno prosirivanje postojecih
 ### 2.Stosic Emilija 1085/2022
   **Uradjeno:** 
-  - Napisani dijagram aktivnosti za 3 slučaja upotrebe u okviru praktične nastave i BPMN za prakticnu nastavu
+  - Napisani dijagram aktivnosti za slučajeve upotrebe u okviru praktične nastave i BPMN za prakticnu nastavu
   - Dodat slucaj uptorebe u okviru vođenja evidencije
 
 ***
@@ -52,8 +52,8 @@
 
 ### 3.Mirko Ilic 1089/2022
   **Uradjeno:** 
-  - Napisan dijagram aktivnosti za teorijski deo nastave i BPMN dijagram
-  dijagram aktivnosti za organizaciju vozila.
+  - Nacrtan dijagram aktivnosti za slučajeve upotrebe za teorijski deo nastave i BPMN dijagram
+  - Nacrtan dijagram aktivnosti za organizaciju vozila.
 ***
 **Planirano za sledecu nedelju:**
   - ER dijagram za ovaj deo informacionog sistema i ostale .
