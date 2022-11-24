@@ -33,26 +33,21 @@
 ## PERIOD: 14.11.2022 - 24.11.2022. Zadatak: Diagrami
 ### 1.Tamara Stojkovic 1091/2022
   **Uradjeno:** 
-  - Diagrami aktivnosti
-  kandidata po grupama
+  - Dijagram aktivnosti za registraciju korisnika i BPMN dijagram takdoje.
 ***
 
   **Planirano za sledecu nedelju:**
-  - Dodavanje dijagrama i novih mogucih slucajeva upotrebe u domenu registracije i administracije.
-
+  - ER dijagram u domenu registracije i administracije i ako je neophodno prosirivanje postojecih
 ### 2.Stosic Emilija 1085/2022
   **Uradjeno:** 
-  - Napisana analiza dela sistema koji se bavi prakticnom obukom kandidata. Prijava za prakticnu obuku, pohadjanje prakticne nastave, prijava polaganja, 
-  i polaganje prakticnog ispita voznje.
+  - Napisan dijagram aktivnosti i BPMN za prakticnunasetavu i dodat slucaj uptorebe za administraciju
 ***
 **Planirano za sledecu nedelju:**
-  - Dodavanje dijagrama i novih mogucih slucajeva upotrebe u domenu teorijske nastave i administracije.
+  - ER dijagram za prakticnu obuku i ako je neophodno dodavanje jos nekih stavki.
 
 ### 3.Mirko Ilic 1089/2022
   **Uradjeno:** 
-  - Napisana analiza dela sistema koji se bavi teorijskom nastavom i takdje dela  administracije. Pohadjanje teorijske nastave, prijava za teorijski 
-  ispit, izlazak na teorijski ispit, kao i evidnecija inventara u pogledu administracije.
-  kandidata po grupama
+  - Napisan dijagram aktivnosti za teorijski deo nastave i BPMN dijagram, kao i dijagram aktivnosti za organizaciju vozila.
 ***
 **Planirano za sledecu nedelju:**
-  - Dodavanje dijagrama i novih mogucih slucajeva upotrebe u domenu teorijske nastave i administracije.
+  - ER dijagram za ovaj deo informacionog sistema i ostale .
