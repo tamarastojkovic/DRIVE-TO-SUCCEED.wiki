@@ -34,8 +34,7 @@
 ### 1.Tamara Stojkovic 1091/2022
   **Uradjeno:** 
   - Nacrtani dijagrami aktivnosti za 3 slučaja upotrebe u okviru podnošenja zahteva za prijavu i BPMN dijagram
-  - Dodat novi slučaj upotrebe Formiranje evidencije o zaposlenima i dijagram slučaja upotrebe za Vođenje evidencije, takođe dodat i slučaj upotrebe Pregled plata za zaposlene u okviru Vođenja finansija
-
+  - Dodat novi slučaj upotrebe Formiranje evidencije o zaposlenima i dijagram slučaja upotrebe, takođe dodat i slučaj upotrebe Pregled plata za zaposlene 
 
 ***
 
