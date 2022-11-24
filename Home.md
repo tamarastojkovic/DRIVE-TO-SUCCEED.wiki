@@ -46,3 +46,9 @@
   - Napisana analiza dela sistema koji se bavi prakticnom obukom kandidata. Prijava za prakticnu obuku, pohadjanje prakticne nastave, prijava polaganja, 
   i polaganje prakticnog ispita voznje.
 ***
+### 3.Mirko Ilic 1089/2022
+  **Uradjeno:** 
+  - Napisana analiza dela sistema koji se bavi teorijskom nastavom i takdje dela  administracije. Pohadjanje teorijske nastave, prijava za teorijski 
+  ispit, izlazak na teorijski ispit, kao i evidnecija inventara u pogledu administracije.
+  kandidata po grupama
+***
