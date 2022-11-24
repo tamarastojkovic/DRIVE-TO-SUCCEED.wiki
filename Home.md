@@ -33,21 +33,27 @@
 ## PERIOD: 14.11.2022 - 24.11.2022. Zadatak: Diagrami
 ### 1.Tamara Stojkovic 1091/2022
   **Uradjeno:** 
-  - Dijagram aktivnosti za registraciju korisnika i BPMN dijagram takdoje.
+  - Nacrtani dijagrami aktivnosti za 3 slučaja upotrebe u okviru podnošenja zahteva za prijavu i BPMN dijagram
+  - Dodat novi slučaj upotrebe Formiranje evidencije o zaposlenima i dijagram slučaja upotrebe za Vođenje evidencije, takođe dodat i slučaj upotrebe Pregled plata za zaposlene u okviru Vođenja finansija
+
+
 ***
 
   **Planirano za sledecu nedelju:**
   - ER dijagram u domenu registracije i administracije i ako je neophodno prosirivanje postojecih
 ### 2.Stosic Emilija 1085/2022
   **Uradjeno:** 
-  - Napisan dijagram aktivnosti i BPMN za prakticnunasetavu i dodat slucaj uptorebe za administraciju
+  - Napisani dijagram aktivnosti za 3 slučaja upotrebe u okviru praktične nastave i BPMN za prakticnu nastavu
+  - Dodat slucaj uptorebe u okviru vođenja evidencije
+
 ***
 **Planirano za sledecu nedelju:**
   - ER dijagram za prakticnu obuku i ako je neophodno dodavanje jos nekih stavki.
 
 ### 3.Mirko Ilic 1089/2022
   **Uradjeno:** 
-  - Napisan dijagram aktivnosti za teorijski deo nastave i BPMN dijagram, kao i dijagram aktivnosti za organizaciju vozila.
+  - Napisan dijagram aktivnosti za teorijski deo nastave i BPMN dijagram
+  dijagram aktivnosti za organizaciju vozila.
 ***
 **Planirano za sledecu nedelju:**
   - ER dijagram za ovaj deo informacionog sistema i ostale .
