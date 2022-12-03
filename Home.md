@@ -56,3 +56,36 @@
 ***
 **Planirano za sledecu nedelju:**
   - ER dijagram za ovaj deo informacionog sistema i ostale .
+
+
+## PERIOD: 24.11.2022 - 03.12.2022. Zadatak: Model baze podataka
+### 1.Tamara Stojkovic 1091/2022
+  **Uradjeno:** 
+  - Nacrtani dodatni dijagrami (dijagrami stanja, dijagram sekvenci, dijagram konteksta)
+  - Napisan opis baze podataka
+  - Nacrtan dijagram klase kojim je predstavljena baza
+
+
+***
+
+  **Planirano za sledecu nedelju:**
+  - Predlog arhitekture sistema (sa pratećim dijagramima) i moguća dorada i proširivanje postojećih rešenja zadataka
+
+### 2.Stosic Emilija 1085/2022
+  **Uradjeno:** 
+  - Nacrtani dijagrami aktivnosti za preostale slučajeve upotrebe (Vođenje evidencije,  Vođenje finansija)
+  - Napisan opis baze podataka
+  - Nacrtan dijagram klase kojim je predstavljena baza
+
+***
+**Planirano za sledecu nedelju:**
+   - Predlog arhitekture sistema (sa pratećim dijagramima) i moguća dorada i proširivanje postojećih rešenja zadataka
+
+### 3.Mirko Ilic 1089/2022
+  **Uradjeno:** 
+  - Napisan opis baze podataka
+  - Nacrtan dijagram klase kojim je predstavljena baza
+***
+**Planirano za sledecu nedelju:**
+    - Predlog arhitekture sistema (sa pratećim dijagramima) i moguća dorada i proširivanje postojećih rešenja zadataka
+
