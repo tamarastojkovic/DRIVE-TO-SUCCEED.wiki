@@ -89,7 +89,7 @@
 **Planirano za sledecu nedelju:**
     - Predlog arhitekture sistema (sa pratećim dijagramima) i moguća dorada i proširivanje postojećih rešenja zadataka
 
-## PERIOD: 23.12.2022 - 08.12.2022. Zadatak: Arhitektura sistema i dijagrami
+## PERIOD: 03.12.2022 - 08.12.2022. Zadatak: Arhitektura sistema i dijagrami
 ### 1.Tamara Stojkovic 1091/2022
   **Uradjeno:** 
   - Napisan predlog arhitekture i nacrtani dijagram isporučivanja i komponenti
