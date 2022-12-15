@@ -97,7 +97,7 @@
 ***
 
   **Planirano za sledecu nedelju:**
-  - Dizajn korisničkog interfejsa proširivanje postojećih rešenja zadataka
+  - Dizajn korisničkog interfejsa i proširivanje postojećih rešenja zadataka
 
 ### 2.Stosic Emilija 1085/2022
   **Uradjeno:** 
@@ -105,11 +105,42 @@
 
 ***
 **Planirano za sledecu nedelju:**
-   - Dizajn korisničkog interfejsa proširivanje postojećih rešenja zadataka
+   - Dizajn korisničkog interfejsa i proširivanje postojećih rešenja zadataka
 
 ### 3.Mirko Ilic 1089/2022
   **Uradjeno:** 
   - Napisan predlog arhitekture i nacrtani dijagram isporučivanja i komponenti
 ***
 **Planirano za sledecu nedelju:**
-   - Dizajn korisničkog interfejsa proširivanje postojećih rešenja zadataka
+   - Dizajn korisničkog interfejsa i proširivanje postojećih rešenja zadataka
+
+## PERIOD: 08.12.2022 - 15.12.2022. Zadatak: Skice/slike predloga korisničkog interfejsa
+### 1.Tamara Stojkovic 1091/2022
+  **Uradjeno:** 
+  - Napravljene se odgovarajuće stranice i dodate slike izgleda korisničkog interfejsa
+
+***
+
+  **Planirano za sledecu nedelju:**
+   - Pravljenje funkcionalnog prototipa
+   - Dorade i proširivanje postojećih rešenja
+
+### 2.Stosic Emilija 1085/2022
+  **Uradjeno:** 
+  - Napravljene se odgovarajuće stranice i dodate slike izgleda korisničkog interfejsa
+
+***
+**Planirano za sledecu nedelju:**
+   - Pravljenje funkcionalnog prototipa
+   - Dorade i proširivanje postojećih rešenja
+
+
+
+### 3.Mirko Ilic 1089/2022
+  **Uradjeno:** 
+  - Napravljene se odgovarajuće stranice i dodate slike izgleda korisničkog interfejsa
+***
+**Planirano za sledecu nedelju:**
+   - Pravljenje funkcionalnog prototipa
+   - Dorade i proširivanje postojećih rešenja
+
