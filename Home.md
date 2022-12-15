@@ -117,7 +117,7 @@
 ## PERIOD: 08.12.2022 - 15.12.2022. Zadatak: Skice/slike predloga korisničkog interfejsa
 ### 1.Tamara Stojkovic 1091/2022
   **Uradjeno:** 
-  - Napravljene se odgovarajuće stranice i dodate slike izgleda korisničkog interfejsa
+  - Napravljene su odgovarajuće stranice i dodate slike izgleda korisničkog interfejsa
 
 ***
 
@@ -127,7 +127,7 @@
 
 ### 2.Stosic Emilija 1085/2022
   **Uradjeno:** 
-  - Napravljene se odgovarajuće stranice i dodate slike izgleda korisničkog interfejsa
+  - Napravljene su odgovarajuće stranice i dodate slike izgleda korisničkog interfejsa
 
 ***
 **Planirano za sledecu nedelju:**
@@ -138,7 +138,7 @@
 
 ### 3.Mirko Ilic 1089/2022
   **Uradjeno:** 
-  - Napravljene se odgovarajuće stranice i dodate slike izgleda korisničkog interfejsa
+  - Napravljene su odgovarajuće stranice i dodate slike izgleda korisničkog interfejsa
 ***
 **Planirano za sledecu nedelju:**
    - Pravljenje funkcionalnog prototipa
