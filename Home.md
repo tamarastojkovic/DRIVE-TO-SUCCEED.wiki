@@ -114,6 +114,7 @@
 **Planirano za sledecu nedelju:**
    - Dizajn korisničkog interfejsa i proširivanje postojećih rešenja zadataka
 
+
 ## PERIOD: 08.12.2022 - 15.12.2022. Zadatak: Skice/slike predloga korisničkog interfejsa
 ### 1.Tamara Stojkovic 1091/2022
   **Uradjeno:** 
@@ -143,4 +144,39 @@
 **Planirano za sledecu nedelju:**
    - Pravljenje funkcionalnog prototipa
    - Dorade i proširivanje postojećih rešenja
+
+## PERIOD: 15.12.2022 - 25.12.2022. Zadatak: Demo jednog funkcionalnog prototipa
+### 1.Tamara Stojkovic 1091/2022
+  **Uradjeno:** 
+  - Napravljen funkcionalni prototip za jedan slučaj upotrebe
+
+***
+
+  **Planirano za sledecu nedelju:**
+   - Dovršavanje funkcionalnog prototipa
+   - Finalna verzija projekta
+
+### 2.Stosic Emilija 1085/2022
+   **Uradjeno:** 
+  - Napravljen funkcionalni prototip za jedan slučaj upotrebe
+
+***
+
+  **Planirano za sledecu nedelju:**
+   - Dovršavanje funkcionalnog prototipa
+   - Finalna verzija projekta
+
+
+
+### 3.Mirko Ilic 1089/2022
+    **Uradjeno:** 
+  - Napravljen funkcionalni prototip za jedan slučaj upotrebe
+
+***
+
+  **Planirano za sledecu nedelju:**
+   - Dovršavanje funkcionalnog prototipa
+   - Finalna verzija projekta
+
+
 
