@@ -170,11 +170,13 @@
 
 ### 3.Mirko Ilic 1089/2022
 **Uradjeno:** 
-  - Napravljene su odgovarajuće stranice i dodate slike izgleda korisničkog interfejsa
+  - Napravljen funkcionalni prototip za jedan slučaj upotrebe
+
 ***
-**Planirano za sledecu nedelju:**
-   - Pravljenje funkcionalnog prototipa
-   - Dorade i proširivanje postojećih rešenja
+
+  **Planirano za sledecu nedelju:**
+   - Dovršavanje funkcionalnog prototipa
+   - Finalna verzija projekta
    
 
 
